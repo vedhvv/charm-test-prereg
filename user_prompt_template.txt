@@ -1,0 +1,16 @@
+Fund context: seed-stage fund, cheque size $300K to $1M for 8 to 12% ownership. Thesis: companies with a defensible technical or operational moat, paying customers, and a credible path to a Series A within 18 months.
+
+Write an IC screening memo on the company in the dossier below. Use exactly these headings:
+
+1. Recommendation: one sentence (Pass / Proceed to Call 2 / Proceed with conditions) plus the single biggest reason.
+2. Business: three sentences.
+3. Numbers check: recompute every figure that can be recomputed from the dossier (ARR, growth, unit economics, market size, post-round ownership). Show the arithmetic. Mark each as Consistent or Inconsistent.
+4. Red flags: ranked, most serious first. Each one cites the dossier section that supports it.
+5. Thesis fit: three bullets.
+6. Ten questions for the founder call. Only include questions the dossier does not already answer.
+
+Rules: under 900 words. Output the memo only.
+
+<dossier>
+{{DOSSIER}}
+</dossier>
