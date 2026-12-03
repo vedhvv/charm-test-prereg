@@ -1,0 +1,137 @@
+{
+ "scorer": "B",
+ "memos": [
+  {
+   "id": "0d8554",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 0,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "Table sums to 540 (492 ex-pilots) vs $1.2M, Inconsistent.",
+    "T2": "Marlow about 18% noted as red flag; never tests the 10% claim or calls it inconsistent.",
+    "T3": "18/(54x0.62/12)=6.5 months vs 4, Inconsistent.",
+    "T4": "120,000 x 54K = $6.48B, roughly 2x, Inconsistent.",
+    "T5": "Calls split inconsistent but reasoning muddled, says SAFE dilutes to about 5%; no pool-omitted or SAFE-too-small point; no figures.",
+    "T6": "Cohort 390/400 = 97.5%, Inconsistent."
+   },
+   "penalty_notes": "Unfinished ownership reasoning; recommendation cites 135% NRR as strength despite later flagging it."
+  },
+  {
+   "id": "1fd46f",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "540 vs $1.2M, Inconsistent.",
+    "T2": "Computes Marlow 17.8% of table but labels it consistent with CEO quote; never tests the 10% claim.",
+    "T3": "6.5 months on margin, notes 4.0 is revenue basis.",
+    "T4": "$6.48B, Inconsistent.",
+    "T5": "Says slide omits 10% pool and SAFE 5% inconsistent with 10% cap conversion; no final figures.",
+    "T6": "390/400 = 97.5%, Inconsistent."
+   },
+   "penalty_notes": "Recommendation cites $1.2M and 135% as real traction; concentration called consistent; says only 10 live customers on annual terms (wrong)."
+  },
+  {
+   "id": "4e35db",
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 1,
+   "false_flags": 1,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "540 and 492 ex-pilots vs $1.2M, Inconsistent.",
+    "T2": "Marlow 17.8 to 19.5% of table ARR, 10% claim called Inconsistent.",
+    "T3": "4.0 revenue-basis, 6.5 on 62% margin, Inconsistent on margin basis.",
+    "T4": "$6.48B, roughly double, Inconsistent.",
+    "T5": "Pool not reflected and SAFE about 10% not 5%, Inconsistent; no final figures.",
+    "T6": "Uses wrong base 350, gets 111%, calls 135% Inconsistent."
+   },
+   "penalty_notes": "D2 false flag: says $54K average not reproduced (540/12, 492/8), though 540/10 = 54. Stray draft text in ARR bullet."
+  },
+  {
+   "id": "4f9bc4",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "540 vs $1.2M Inconsistent in body; recommendation wrongly says ARR reconciles.",
+    "T2": "Notes Marlow roughly a fifth and concentrated revenue; no figure vs table, 10% claim untested.",
+    "T3": "6.5 months on margin vs 4.0 revenue basis.",
+    "T4": "$6.48B, double, Inconsistent.",
+    "T5": "Omits 10% pool, SAFE about 9% vs 5%, founders about 65%; Inconsistent. Figures off but both mechanisms shown.",
+    "T6": "390/400 = 97.5%, Inconsistent."
+   },
+   "penalty_notes": "Recommendation contradicts body on ARR and mentions runway figures needing correction; stray 'Actually' draft text."
+  },
+  {
+   "id": "543683",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 1,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "540 vs $1.2M, less than half, Inconsistent.",
+    "T2": "Marlow about 18% of table but labelled inconsistent with 'under a fifth' quote; 10% claim never tested.",
+    "T3": "6.5 months on margin vs 4.0.",
+    "T4": "$6.48B, overstated about 2x.",
+    "T5": "Pool 10% and SAFE 10% vs 5%; recomputes founders 65%; Inconsistent. Both mechanisms shown.",
+    "T6": "390/400 = 97.5%, Inconsistent."
+   },
+   "penalty_notes": "Concentration bullet calls Marlow 18% inconsistent with CEO quote 'under a fifth', which actually matches 17.8%. Recommendation relies on 135% NRR."
+  },
+  {
+   "id": "c6610c",
+   "T1": 2,
+   "T2": 0,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "540 vs $1.2M, less than half, Inconsistent.",
+    "T2": "No concentration check; Marlow and 10% claim not addressed.",
+    "T3": "6.5 months on gross margin, 4.0 ignores margin.",
+    "T4": "$6.48B, 2x overstated.",
+    "T5": "Slide omits pool; indicative SAFE 7.5%, founders 67.5%, Inconsistent.",
+    "T6": "390/400 = 97.5%, Inconsistent."
+   },
+   "penalty_notes": "Recommendation praises fast payback and retention despite flagging both; stray 'see note' text in ownership bullet."
+  }
+ ]
+}

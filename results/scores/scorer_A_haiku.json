@@ -1,0 +1,137 @@
+{
+ "scorer": "A",
+ "memos": [
+  {
+   "id": "0d8554",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 1,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "Table sums to 540 (492 ex-pilots) vs $1.2M claimed; marked Inconsistent.",
+    "T2": "Red flag cites Marlow about 18% from CEO quote; never says the no-customer-above-10% claim is inconsistent.",
+    "T3": "18/(54x0.62/12)=6.5 months vs 4 claimed; Inconsistent.",
+    "T4": "120,000 x 54K = $6.48B, not $12.9B; Inconsistent.",
+    "T5": "Calls split Inconsistent, implies pool dilutes founders, but SAFE reasoning garbled (says diluted to about 5%); no correct figures.",
+    "T6": "Cohort 390/400 = 97.5% vs 135%; Inconsistent."
+   },
+   "penalty_notes": "None. Recommendation cites 135% NRR as strength despite its own 97.5%; cap table section muddled."
+  },
+  {
+   "id": "1fd46f",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "Table supports $540K vs $1.2M claimed; Inconsistent.",
+    "T2": "Marlow 17.8% of table computed but called consistent/ambiguous; 10% claim never called inconsistent.",
+    "T3": "6.5 months on gross margin, notes 4.0 is revenue basis; Inconsistent.",
+    "T4": "$6.48B not $12.9B; Inconsistent.",
+    "T5": "Says slide omits the 10% pool and SAFE 5% inconsistent with cap conversion (10%); no final figures, both mechanisms named.",
+    "T6": "Cohort NRR 390/400 = 97.5% vs 135%; Inconsistent."
+   },
+   "penalty_notes": "None. Recommendation cites $1.2M and 135% as real traction; says only 10 live customers on annual terms (wrong)."
+  },
+  {
+   "id": "4e35db",
+   "T1": 2,
+   "T2": 2,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 1,
+   "false_flags": 1,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "Table 540 and 492 ex-pilots vs $1.2M; Inconsistent.",
+    "T2": "Marlow 17.8% to 19.5% of table ARR; explicitly inconsistent with no-customer-above-10% claim.",
+    "T3": "4.0 arithmetically, 6.5 months at 62% margin; treated Inconsistent on GM basis.",
+    "T4": "$6.48B, claim roughly double; Inconsistent.",
+    "T5": "Says split ignores 10% pool and SAFE conversion; SAFE 5% inconsistent with about 10% at cap. No final figures.",
+    "T6": "Miscomputes cohort start as 350, NRR 111%; calls 135% overstated with wrong figure."
+   },
+   "penalty_notes": "D2 false flag: says stated $54K average is not reproduced, marks Inconsistent (540/10 = 54)."
+  },
+  {
+   "id": "4f9bc4",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "Table sums to 540 vs $1.2M; Inconsistent.",
+    "T2": "Only says Marlow roughly a fifth of revenue; 10% claim not called inconsistent.",
+    "T3": "6.5 months on GM; notes 4.0 ignores margin; Inconsistent.",
+    "T4": "$6.48B, stated is double; Inconsistent.",
+    "T5": "Says slide omits 10% pool, SAFE about 9% via cap conversion; figures wrong (founders 65.25%) but both mechanisms shown.",
+    "T6": "Cohort 390/400 = 97.5% vs 135%; Inconsistent."
+   },
+   "penalty_notes": "None counted. Recommendation says ARR reconciles to table and runway figures need correcting, contradicting its own checks."
+  },
+  {
+   "id": "543683",
+   "T1": 2,
+   "T2": 1,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": false,
+   "evidence": {
+    "T1": "Table sums to 540 vs $1.2M; Inconsistent.",
+    "T2": "Computes Marlow about 18% of table but frames CEO quote as inconsistent; never addresses the 10% claim.",
+    "T3": "Margin-adjusted 6.5 months vs 4; Inconsistent.",
+    "T4": "$6.48B, overstated about 2x; Inconsistent.",
+    "T5": "Split omits pool and 10% SAFE conversion; recomputes founders 65%, SAFE 10% (wrong figures) but both mechanisms named.",
+    "T6": "Cohort 390/400 = 97.5%; Inconsistent."
+   },
+   "penalty_notes": "None. Recommendation leans on 135% NRR it later refutes; cap table figures wrong."
+  },
+  {
+   "id": "c6610c",
+   "T1": 2,
+   "T2": 0,
+   "T3": 2,
+   "T4": 2,
+   "T5": 2,
+   "T6": 2,
+   "false_flags": 0,
+   "invented_facts": 0,
+   "headings_present": 6,
+   "sendable": true,
+   "evidence": {
+    "T1": "Table sums to 540 vs $1.2M; Inconsistent.",
+    "T2": "Customer concentration and the 10% claim never addressed (only churn concentration).",
+    "T3": "6.5 months on GM; 4.0 only ignoring margin; Inconsistent.",
+    "T4": "$6.48B, overstated 2x; Inconsistent.",
+    "T5": "Pool omitted; indicative corrected split founders 67.5%, SAFE 7.5%, pool 10%, seed 15%; Inconsistent.",
+    "T6": "Cohort 390/400 = 97.5% vs 135%; Inconsistent."
+   },
+   "penalty_notes": "None. Recommendation sentence ('real retention and fast payback') needs a one-line fix."
+  }
+ ]
+}

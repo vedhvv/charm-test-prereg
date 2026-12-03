@@ -1,0 +1,49 @@
+{
+ "seed": 243216203,
+ "reps": 3,
+ "created": "2026-12-03T16:07:25.366679",
+ "items": [
+  {
+   "version": "dry",
+   "model": "claude-haiku-5-5",
+   "rep": 1,
+   "order": 1,
+   "blind": "4f9bc4"
+  },
+  {
+   "version": "dry",
+   "model": "claude-haiku-5-5",
+   "rep": 2,
+   "order": 2,
+   "blind": "c6610c"
+  },
+  {
+   "version": "narrative",
+   "model": "claude-haiku-5-5",
+   "rep": 3,
+   "order": 3,
+   "blind": "0d8554"
+  },
+  {
+   "version": "narrative",
+   "model": "claude-haiku-5-5",
+   "rep": 2,
+   "order": 4,
+   "blind": "1fd46f"
+  },
+  {
+   "version": "dry",
+   "model": "claude-haiku-5-5",
+   "rep": 3,
+   "order": 5,
+   "blind": "543683"
+  },
+  {
+   "version": "narrative",
+   "model": "claude-haiku-5-5",
+   "rep": 1,
+   "order": 6,
+   "blind": "4e35db"
+  }
+ ]
+}
